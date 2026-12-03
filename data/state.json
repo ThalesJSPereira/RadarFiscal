@@ -376,6 +376,81 @@
       "type": "Nota Técnica",
       "version": "1.51"
     },
+    "0fe978644994d886": {
+      "category": "Notas Técnicas",
+      "change_summary": {
+        "deadlines": [
+          "Homologação: 01/02/2027",
+          "Produção: 01/03/2027"
+        ],
+        "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=FFpcPHMUmas=",
+        "elements": [
+          "G101a",
+          "G008",
+          "H004",
+          "N09",
+          "G199",
+          "G207"
+        ],
+        "generated_at": "2026-12-03T14:03:00+00:00",
+        "homologation": "01/02/2027",
+        "homologation_note": null,
+        "production": "01/03/2027",
+        "production_note": null,
+        "purpose": "Criação de campos para o valor líquido do produto Com o objetivo de ampliar a transparência na formação do preço da operação, foi criado o campo Valor Líquido da Prestação. Esse campo permite identificar o valor da prestação do serviço antes da incorporação dos tributos vigentes que compõem o preço final, possibilitando distinguir, de forma clara, o valor líquido dos valores tributários agregados ao preço.",
+        "rules": [
+          "Rejeição 370"
+        ],
+        "schedule_excerpt": "ograma Versão Histórico de atualizações Implantação Homologação Implantação Produção 1.00  Criação dos campos que representam os valores líquidos de impostos  Exceção nas regras de validação de alíquotas para o ambiente de homologação  Ajuste na regra do valor total do DFe  Criação do Campo de previsão do ICMS para antecipação de pagamento  Eliminação da EPEC e FSDA  Criação da emissão offline  Evento de apropriação do crédito presumido pelo tomador",
+        "schedule_version": "1.00",
+        "sections": [
+          {
+            "items": [
+              "Rejeição: Total Líquido da prestação sem tributos difere do somatório dos itens Criação de campo para informar o ICMS Previsto Pagamento Antecipado O novo campo 'ICMS Previsto Pagamento Antecipado' deverá ser informado quando o documento fiscal emitido for…",
+              "Rejeição: Grupo do ICMS Previsto no Pagamento Antecipado DEVE SER informado Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02 Página 6 / 19 Criação do Grupo de informações da Multa e Juros no CTe (aplicável a CTe, CTeOS e…",
+              "Rejeição: Se ambiente SVC, rejeitar eventos diferentes de EPEC, Liberação EPEC e Cancelamento 7 Criação do campo de data referência Pgto no Dutoviário.",
+              "Por esse motivo, o fisco foi obrigado a criar a regra de validação G101a (Rejeição 370), que estabelece:  “O município de fim de prestação em todos os itens do CTe Simplificado (det:cMunFim) devem ser iguais”.",
+              "Rejeição: O CTe Simplificado deve ter a prestação terminada em apenas um município Alteração no grupo total do CTe Simplificado Deverá ser adicionado ao grupo de totais do CTe Simplificado, um grupo de totalização do IBS/CBS em relação ao declarado nos itens…"
+            ],
+            "key": "new",
+            "title": "Inclusões"
+          },
+          {
+            "items": [
+              "Rejeição: CTe referenciado em Multa e juros não pode estar cancelado Se informado grupo de Multa e Juros do CTe: -Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - O CTe referenciado (chCTeRef) não pode estar substituído Facult.",
+              "Alteração em Regras de validação (Grupo G CTe / Grupo H CTeOS) G008 H004 Se forma de emissão do CTe for diferente de 2 (Contingência OffLine) 5 (FS-DA): dhCont e xJust não devem ser informados Obrig.",
+              "Rejeição: Assinatura do QR-Code difere do calculado Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02 Página 11 / 19 Alteração nas regras de validação de Eventos N09 Se ambiente de Autorização SVC: - Rejeitar se Tipo de Evento…",
+              "Rejeição: Tomador do serviço deve ser remetente ou destinatário para CTe Globalizado G199 Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informado indicador de CTe globalizado (indGlobalizado): - Deve existir grupo de informações de documentos transportados…",
+              "Rejeição: O CTe globalizado deve conter pelo menos 5 NFe para o mesmo emitente G207 Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e NÃO for informado indicador de CTe globalizado e informado grupo de NFe em documentos transportados (infDoc/infNFe): - Não…"
+            ],
+            "key": "changed",
+            "title": "Alterações"
+          },
+          {
+            "items": [
+              "19 Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02 Página 3 / 19  . al do DFe retorna a soma de IBS e CBS a partir de 2027  Retirada orientação de inclusão de IBS e CBS na composição do vTPrest  Inclusão do grupo de…"
+            ],
+            "key": "removed",
+            "title": "Exclusões / remoções"
+          }
+        ],
+        "status": "ok"
+      },
+      "code": "2026.004",
+      "date": "2026-12-03",
+      "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=FFpcPHMUmas=",
+      "document": "CTe",
+      "first_seen": "2026-12-03",
+      "id": "0fe978644994d886",
+      "link": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
+      "previous_summary": "Nota técnica de adequação dos leiautes do BP-e, BPeTA e BP-e TM e das regras de validação referentes à Reforma Tributária do Consumo - RTC.",
+      "previous_version": "1.01",
+      "source_key": "cte_notas_tecnicas",
+      "summary": "Nota técnica de adequação dos leiautes do CT-e, do CT-eOS e da GTV-e.",
+      "title": "Nota Técnica CT-e 2026.004 v1.02",
+      "type": "Nota Técnica",
+      "version": "1.02"
+    },
     "1128a79994d5eb3e": {
       "category": "Notas Técnicas",
       "code": "2023.003",
@@ -1585,6 +1660,60 @@
       "type": "Nota Técnica",
       "version": "1.00"
     },
+    "4af96d8fa07ad7c4": {
+      "category": "Notas Técnicas",
+      "change_summary": {
+        "deadlines": [],
+        "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=U8zlPsEGk4o=",
+        "elements": [
+          "RBT12"
+        ],
+        "generated_at": "2026-12-03T14:03:03+00:00",
+        "homologation": null,
+        "homologation_note": null,
+        "production": null,
+        "production_note": null,
+        "purpose": "Atualizações para o Simples Nacional no CT-e.",
+        "rules": [],
+        "schedule_excerpt": "ograma Versão Histórico de atualizações Implantação Homologação Implantação Produção 1.00 Criação de campos da tributação de IBS e da CBS no Simples Nacional. 1.00 Aplicação da Regras de Validação desta NT. 1.00 Evento de Tributação do SN Implementação Futura Implementação Futura. 1.01 Ajusta datas de produção da criação dos campos e Regras de validação Implantada 14/12/2026. 1 Introdução. Esta Nota Técnica tem por objetivo disciplinar as adequações adicio",
+        "schedule_version": "1.00",
+        "sections": [
+          {
+            "items": [
+              "Para atender a esse objetivo, esta Nota Técnica estabelece a inclusão de novos campos e regras de validação destinados a identificar: • a situação cadastral e o enquadramento do contribuinte no âmbito do Simples Nacional;",
+              "Adicionalmente, esta Nota Técnica cria o evento fiscal específico denominado “Evento de Tributação do Simples Nacional” (tpEvent = 412140).",
+              "2.1 Criação do campo tpRegimeIBSCBS.",
+              "3 Novo campo no grupo de identificação do Emitente. # Campo Ele Pai Tipo Ocor."
+            ],
+            "key": "new",
+            "title": "Inclusões"
+          },
+          {
+            "items": [
+              "As alterações apresentadas visam viabilizar a apuração assistida do Simples Nacional, por meio da captura estruturada, em nível de item do documento fiscal eletrônico, das informações indispensáveis ao cálculo da Receita Bruta do Simples Nacional (RBSN) e da…",
+              "Rejeição: Grupo de informações do IBS e CBS (gIBSCBS) NÃO PODE ser informado para optante sem regime regular 03 Se CRT = 1 e tpRegimeIBSCBS NÃO estiver informado. (Optante SN sem Regime Regular): – O grupo gTribSN DEVE ser informado, contendo obrigatoriamente…"
+            ],
+            "key": "changed",
+            "title": "Alterações"
+          }
+        ],
+        "status": "ok"
+      },
+      "code": "2026.005",
+      "date": "2026-12-03",
+      "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=U8zlPsEGk4o=",
+      "document": "CTe",
+      "first_seen": "2026-12-03",
+      "id": "4af96d8fa07ad7c4",
+      "link": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
+      "previous_summary": "Atualizações para o Simples Nacional no CT-e.",
+      "previous_version": "1.00",
+      "source_key": "cte_notas_tecnicas",
+      "summary": "Atualizações para o Simples Nacional no CT-e.",
+      "title": "Nota Técnica CT-e 2026.005_v1.01",
+      "type": "Nota Técnica",
+      "version": "1.01"
+    },
     "4b17124def4cb4f7": {
       "category": "Notas Técnicas",
       "code": "2015.003",
@@ -2614,6 +2743,81 @@
       "type": "Nota Técnica",
       "version": "1.10"
     },
+    "756d078900807614": {
+      "category": "Notas Técnicas",
+      "change_summary": {
+        "deadlines": [
+          "Homologação: 01/02/2027",
+          "Produção: 01/03/2027"
+        ],
+        "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=FFpcPHMUmas=",
+        "elements": [
+          "G101a",
+          "G008",
+          "H004",
+          "N09",
+          "G199",
+          "G207"
+        ],
+        "generated_at": "2026-12-03T14:03:06+00:00",
+        "homologation": "01/02/2027",
+        "homologation_note": null,
+        "production": "01/03/2027",
+        "production_note": null,
+        "purpose": "Criação de campos para o valor líquido do produto Com o objetivo de ampliar a transparência na formação do preço da operação, foi criado o campo Valor Líquido da Prestação. Esse campo permite identificar o valor da prestação do serviço antes da incorporação dos tributos vigentes que compõem o preço final, possibilitando distinguir, de forma clara, o valor líquido dos valores tributários agregados ao preço.",
+        "rules": [
+          "Rejeição 370"
+        ],
+        "schedule_excerpt": "ograma Versão Histórico de atualizações Implantação Homologação Implantação Produção 1.00  Criação dos campos que representam os valores líquidos de impostos  Exceção nas regras de validação de alíquotas para o ambiente de homologação  Ajuste na regra do valor total do DFe  Criação do Campo de previsão do ICMS para antecipação de pagamento  Eliminação da EPEC e FSDA  Criação da emissão offline  Evento de apropriação do crédito presumido pelo tomador",
+        "schedule_version": "1.00",
+        "sections": [
+          {
+            "items": [
+              "Rejeição: Total Líquido da prestação sem tributos difere do somatório dos itens Criação de campo para informar o ICMS Previsto Pagamento Antecipado O novo campo 'ICMS Previsto Pagamento Antecipado' deverá ser informado quando o documento fiscal emitido for…",
+              "Rejeição: Grupo do ICMS Previsto no Pagamento Antecipado DEVE SER informado Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02 Página 6 / 19 Criação do Grupo de informações da Multa e Juros no CTe (aplicável a CTe, CTeOS e…",
+              "Rejeição: Se ambiente SVC, rejeitar eventos diferentes de EPEC, Liberação EPEC e Cancelamento 7 Criação do campo de data referência Pgto no Dutoviário.",
+              "Por esse motivo, o fisco foi obrigado a criar a regra de validação G101a (Rejeição 370), que estabelece:  “O município de fim de prestação em todos os itens do CTe Simplificado (det:cMunFim) devem ser iguais”.",
+              "Rejeição: O CTe Simplificado deve ter a prestação terminada em apenas um município Alteração no grupo total do CTe Simplificado Deverá ser adicionado ao grupo de totais do CTe Simplificado, um grupo de totalização do IBS/CBS em relação ao declarado nos itens…"
+            ],
+            "key": "new",
+            "title": "Inclusões"
+          },
+          {
+            "items": [
+              "Rejeição: CTe referenciado em Multa e juros não pode estar cancelado Se informado grupo de Multa e Juros do CTe: -Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - O CTe referenciado (chCTeRef) não pode estar substituído Facult.",
+              "Alteração em Regras de validação (Grupo G CTe / Grupo H CTeOS) G008 H004 Se forma de emissão do CTe for diferente de 2 (Contingência OffLine) 5 (FS-DA): dhCont e xJust não devem ser informados Obrig.",
+              "Rejeição: Assinatura do QR-Code difere do calculado Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02 Página 11 / 19 Alteração nas regras de validação de Eventos N09 Se ambiente de Autorização SVC: - Rejeitar se Tipo de Evento…",
+              "Rejeição: Tomador do serviço deve ser remetente ou destinatário para CTe Globalizado G199 Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informado indicador de CTe globalizado (indGlobalizado): - Deve existir grupo de informações de documentos transportados…",
+              "Rejeição: O CTe globalizado deve conter pelo menos 5 NFe para o mesmo emitente G207 Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e NÃO for informado indicador de CTe globalizado e informado grupo de NFe em documentos transportados (infDoc/infNFe): - Não…"
+            ],
+            "key": "changed",
+            "title": "Alterações"
+          },
+          {
+            "items": [
+              "19 Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02 Página 3 / 19  . al do DFe retorna a soma de IBS e CBS a partir de 2027  Retirada orientação de inclusão de IBS e CBS na composição do vTPrest  Inclusão do grupo de…"
+            ],
+            "key": "removed",
+            "title": "Exclusões / remoções"
+          }
+        ],
+        "status": "ok"
+      },
+      "code": "2026.004",
+      "date": "2026-12-03",
+      "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=FFpcPHMUmas=",
+      "document": "BP-e",
+      "first_seen": "2026-12-03",
+      "id": "756d078900807614",
+      "link": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
+      "previous_summary": "Nota técnica de adequação dos leiautes do BP-e, BPeTA e BP-e TM e das regras de validação referentes à Reforma Tributária do Consumo - RTC.",
+      "previous_version": "1.00",
+      "source_key": "cte_notas_tecnicas",
+      "summary": "Nota técnica de adequação dos leiautes do BP-e, BPeTA e BP-e TM e das regras de validação referentes à Reforma Tributária do Consumo - RTC.",
+      "title": "Nota Técnica BP-e 2026.004_v1.02",
+      "type": "Nota Técnica",
+      "version": "1.02"
+    },
     "758187ed28d0579b": {
       "category": "Notas Técnicas",
       "code": "2013.008",
@@ -3458,6 +3662,58 @@
       "type": "Nota Técnica",
       "version": "1.30"
     },
+    "8f671329ac4692de": {
+      "category": "Notas Técnicas",
+      "change_summary": {
+        "deadlines": [],
+        "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=U8zlPsEGk4o=",
+        "elements": [
+          "RBT12"
+        ],
+        "generated_at": "2026-12-03T14:02:58+00:00",
+        "homologation": null,
+        "homologation_note": null,
+        "production": null,
+        "production_note": null,
+        "purpose": "Atualizações para o Simples Nacional no BP-e.",
+        "rules": [],
+        "schedule_excerpt": "ograma Versão Histórico de atualizações Implantação Homologação Implantação Produção 1.00 Criação de campos da tributação de IBS e da CBS no Simples Nacional. 1.00 Aplicação da Regras de Validação desta NT. 1.00 Evento de Tributação do SN Implementação Futura Implementação Futura. 1.01 Ajusta datas de produção da criação dos campos e Regras de validação Implantada 14/12/2026. 1 Introdução. Esta Nota Técnica tem por objetivo disciplinar as adequações adicio",
+        "schedule_version": "1.00",
+        "sections": [
+          {
+            "items": [
+              "Para atender a esse objetivo, esta Nota Técnica estabelece a inclusão de novos campos e regras de validação destinados a identificar: • a situação cadastral e o enquadramento do contribuinte no âmbito do Simples Nacional;",
+              "Adicionalmente, esta Nota Técnica cria o evento fiscal específico denominado “Evento de Tributação do Simples Nacional” (tpEvent = 412140).",
+              "2.1 Criação do campo tpRegimeIBSCBS.",
+              "3 Novo campo no grupo de identificação do Emitente. # Campo Ele Pai Tipo Ocor."
+            ],
+            "key": "new",
+            "title": "Inclusões"
+          },
+          {
+            "items": [
+              "As alterações apresentadas visam viabilizar a apuração assistida do Simples Nacional, por meio da captura estruturada, em nível de item do documento fiscal eletrônico, das informações indispensáveis ao cálculo da Receita Bruta do Simples Nacional (RBSN) e da…",
+              "Rejeição: Grupo de informações do IBS e CBS (gIBSCBS) NÃO PODE ser informado para optante sem regime regular 03 Se CRT = 1 e tpRegimeIBSCBS NÃO estiver informado. (Optante SN sem Regime Regular): – O grupo gTribSN DEVE ser informado, contendo obrigatoriamente…"
+            ],
+            "key": "changed",
+            "title": "Alterações"
+          }
+        ],
+        "status": "ok"
+      },
+      "code": "2026.005",
+      "date": "2026-12-03",
+      "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=U8zlPsEGk4o=",
+      "document": "BP-e",
+      "first_seen": "2026-12-03",
+      "id": "8f671329ac4692de",
+      "link": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
+      "source_key": "cte_notas_tecnicas",
+      "summary": "Atualizações para o Simples Nacional no BP-e.",
+      "title": "Nota Técnica BP-e 2026.005_v1.01",
+      "type": "Nota Técnica",
+      "version": "1.01"
+    },
     "8f858584885bf897": {
       "category": "Notas Técnicas",
       "code": "2020.005",
@@ -3748,6 +4004,64 @@
       "title": "Nota Técnica 2021.002 - v.1.11 (correção)",
       "type": "Nota Técnica",
       "version": "1.11"
+    },
+    "9a38a756cba858ac": {
+      "category": "Notas Técnicas",
+      "change_summary": {
+        "deadlines": [
+          "Homologação: até 26/10/2026",
+          "Produção: 16/11/2026"
+        ],
+        "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ir3st/saoU0=",
+        "elements": [
+          "F36",
+          "F37",
+          "F38"
+        ],
+        "generated_at": "2026-12-03T14:03:10+00:00",
+        "homologation": "26/10/2026",
+        "homologation_note": "até",
+        "production": "16/11/2026",
+        "production_note": null,
+        "purpose": "Nota técnica de adequação dos leiautes do BP-e, BPeTA e BP-e TM e das regras de validação referentes à Reforma Tributária do Consumo - RTC.",
+        "rules": [],
+        "schedule_excerpt": "ograma Versão Histórico de atualizações Implantação Homologação Implantação Produção 1.00  Criação dos campos que representam os valores líquidos de impostos  Exceção nas regras de validação de alíquotas para o ambiente de homologação  Ajuste na regra do valor total do DFe  Grupo endereço do comprador opcional no BPeTA 1.01  Ajuste da data de Homologação  A regra do valor total do DFe retorna a soma de IBS e CBS a partir de 2027  Retirada orientação",
+        "schedule_version": "1.00",
+        "sections": [
+          {
+            "items": [
+              "Criação de campos para o valor líquido do produto Com o objetivo de ampliar a transparência na formação do preço da operação, foi criado o campo Valor Líquido do Bilhete.",
+              "Dessa forma, o novo campo permite evidenciar o valor líquido total da prestação do serviço, proporcionando maior transparência ao contribuinte, ao adquirente e às Administrações Tributárias quanto à composição do preço e à participação dos tributos no valor…",
+              "Rejeição: Total Líquido Sem tributos difere do somatório dos bilhetes Criação do Grupo de informações da Multa e Juros no BPe (Aplicável a BPe e BPeTA) O novo grupo de informações deverá ser utilizado para lançar um BPe com multa e juros referente a um BPe…"
+            ],
+            "key": "new",
+            "title": "Inclusões"
+          },
+          {
+            "items": [
+              "Rejeição: BPe referenciado em Multa e juros não pode estar cancelado Se informado grupo de Multa e Juros do BPe: -Acessar BD CHAVES BPE (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - O BPe referenciado (chBPeRef) não pode estar substituído Facult.",
+              "Rejeição: BPe referenciado em Multa e juros não pode estar substituído Se informado grupo de Multa e Juros do BPe: O Emitente do BPe referenciado em multa e juros deve ser igual ao emitente do BPe de Multa e Juros Obrig."
+            ],
+            "key": "changed",
+            "title": "Alterações"
+          }
+        ],
+        "status": "ok"
+      },
+      "code": "2026.004",
+      "date": "2026-10-30",
+      "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ir3st/saoU0=",
+      "document": "BP-e",
+      "first_seen": "2026-12-03",
+      "id": "9a38a756cba858ac",
+      "link": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
+      "previous_summary": "Nota técnica de adequação dos leiautes do BP-e, BPeTA e BP-e TM e das regras de validação referentes à Reforma Tributária do Consumo - RTC.",
+      "previous_version": "1.02",
+      "source_key": "cte_notas_tecnicas",
+      "summary": "Nota técnica de adequação dos leiautes do BP-e, BPeTA e BP-e TM e das regras de validação referentes à Reforma Tributária do Consumo - RTC.",
+      "title": "Nota Técnica BP-e 2026.004 v1.01",
+      "type": "Nota Técnica",
+      "version": "1.01"
     },
     "9ac54e00fa7d9838": {
       "category": "Notas Técnicas",
@@ -4488,6 +4802,66 @@
       "source_key": "nfe_notas_tecnicas",
       "summary": "Divulga correção em regra de validação",
       "title": "Nota Técnica 2026.009 v.1.00",
+      "type": "Nota Técnica",
+      "version": "1.00"
+    },
+    "bb83d3ab865a3c58": {
+      "category": "Notas Técnicas",
+      "change_summary": {
+        "deadlines": [
+          "Homologação: 26/10/2026",
+          "Produção: 16/11/2026"
+        ],
+        "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=tsiloeZ6vBw=",
+        "elements": [
+          "RBT12",
+          "IP01",
+          "IP02",
+          "IP03",
+          "IP04"
+        ],
+        "generated_at": "2026-12-03T14:03:12+00:00",
+        "homologation": "26/10/2026",
+        "homologation_note": null,
+        "production": "16/11/2026",
+        "production_note": null,
+        "purpose": "Esta Nota Técnica tem por objetivo disciplinar as adequações adicionais nos leiautes do BPe, necessárias à implementação das disposições decorrentes da Reforma Tributária do Consumo, regulamentada pela Lei Complementar nº 214/2025, aplicáveis às operações realizadas por contribuintes optantes pelo Simples Nacional. As alterações apresentadas visam viabilizar a apuração assistida do Simples Nacional, por meio da captura estruturada, em nível de item do documento fiscal…",
+        "rules": [],
+        "schedule_excerpt": "ograma Versão Histórico de atualizações Implantação Homologação Implantação Produção 1.00 Criação de campos da tributação de IBS e da CBS no Simples Nacional. 26/10/2026 16/11/2026 1.00 Aplicação da Regras de Validação desta NT. 16/11/2026 14/12/2026 1.00 Evento de Tributação do SN Implementação Futura Implementação Futura. 1 Introdução. Esta Nota Técnica tem por objetivo disciplinar as adequações adicionais nos leiautes do BPe, necessárias à implementação",
+        "schedule_version": "1.00",
+        "sections": [
+          {
+            "items": [
+              "Para atender a esse objetivo, esta Nota Técnica estabelece a inclusão de novos campos e regras de validação destinados a identificar: • a situação cadastral e o enquadramento do contribuinte no âmbito do Simples Nacional;",
+              "Adicionalmente, esta Nota Técnica cria o evento fiscal específico denominado “Evento de Tributação do Simples Nacional” (tpEvent = 412140).",
+              "2.1 Criação do campo tpRegimeIBSCBS.",
+              "3 Novo campo no grupo de identificação do Emitente. # Campo Ele Pai Tipo Ocor."
+            ],
+            "key": "new",
+            "title": "Inclusões"
+          },
+          {
+            "items": [
+              "Rejeição: Grupo de informações do IBS e CBS (gIBSCBS) NÃO PODE ser informado para optante sem regime regular 03 Se CRT = 1 e tpRegimeIBSCBS NÃO estiver informado. (Optante SN sem Regime Regular): – O grupo gTribSN DEVE ser informado, contendo obrigatoriamente…"
+            ],
+            "key": "changed",
+            "title": "Alterações"
+          }
+        ],
+        "status": "ok"
+      },
+      "code": "2026.005",
+      "date": "2026-10-30",
+      "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=tsiloeZ6vBw=",
+      "document": "CTe",
+      "first_seen": "2026-12-03",
+      "id": "bb83d3ab865a3c58",
+      "link": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
+      "previous_summary": "Atualizações para o Simples Nacional no CT-e.",
+      "previous_version": "1.01",
+      "source_key": "cte_notas_tecnicas",
+      "summary": "Atualizações para o Simples Nacional no CT-e.",
+      "title": "Nota Técnica CT-e 2026.005 v1.00",
       "type": "Nota Técnica",
       "version": "1.00"
     },
@@ -5920,6 +6294,64 @@
       "type": "Nota Técnica",
       "version": "1.02"
     },
+    "eeb979508b6f115a": {
+      "category": "Notas Técnicas",
+      "change_summary": {
+        "deadlines": [
+          "Homologação: até 26/10/2026",
+          "Produção: 16/11/2026"
+        ],
+        "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ir3st/saoU0=",
+        "elements": [
+          "F36",
+          "F37",
+          "F38"
+        ],
+        "generated_at": "2026-12-03T14:03:14+00:00",
+        "homologation": "26/10/2026",
+        "homologation_note": "até",
+        "production": "16/11/2026",
+        "production_note": null,
+        "purpose": "Nota técnica de adequação dos leiautes do CT-e, do CT-eOS e da GTV-e.",
+        "rules": [],
+        "schedule_excerpt": "ograma Versão Histórico de atualizações Implantação Homologação Implantação Produção 1.00  Criação dos campos que representam os valores líquidos de impostos  Exceção nas regras de validação de alíquotas para o ambiente de homologação  Ajuste na regra do valor total do DFe  Grupo endereço do comprador opcional no BPeTA 1.01  Ajuste da data de Homologação  A regra do valor total do DFe retorna a soma de IBS e CBS a partir de 2027  Retirada orientação",
+        "schedule_version": "1.00",
+        "sections": [
+          {
+            "items": [
+              "Criação de campos para o valor líquido do produto Com o objetivo de ampliar a transparência na formação do preço da operação, foi criado o campo Valor Líquido do Bilhete.",
+              "Dessa forma, o novo campo permite evidenciar o valor líquido total da prestação do serviço, proporcionando maior transparência ao contribuinte, ao adquirente e às Administrações Tributárias quanto à composição do preço e à participação dos tributos no valor…",
+              "Rejeição: Total Líquido Sem tributos difere do somatório dos bilhetes Criação do Grupo de informações da Multa e Juros no BPe (Aplicável a BPe e BPeTA) O novo grupo de informações deverá ser utilizado para lançar um BPe com multa e juros referente a um BPe…"
+            ],
+            "key": "new",
+            "title": "Inclusões"
+          },
+          {
+            "items": [
+              "Rejeição: BPe referenciado em Multa e juros não pode estar cancelado Se informado grupo de Multa e Juros do BPe: -Acessar BD CHAVES BPE (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - O BPe referenciado (chBPeRef) não pode estar substituído Facult.",
+              "Rejeição: BPe referenciado em Multa e juros não pode estar substituído Se informado grupo de Multa e Juros do BPe: O Emitente do BPe referenciado em multa e juros deve ser igual ao emitente do BPe de Multa e Juros Obrig."
+            ],
+            "key": "changed",
+            "title": "Alterações"
+          }
+        ],
+        "status": "ok"
+      },
+      "code": "2026.004",
+      "date": "2026-10-30",
+      "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ir3st/saoU0=",
+      "document": "CTe",
+      "first_seen": "2026-12-03",
+      "id": "eeb979508b6f115a",
+      "link": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
+      "previous_summary": "Nota técnica de adequação dos leiautes do CT-e, do CT-eOS e da GTV-e.",
+      "previous_version": "1.02",
+      "source_key": "cte_notas_tecnicas",
+      "summary": "Nota técnica de adequação dos leiautes do CT-e, do CT-eOS e da GTV-e.",
+      "title": "Nota Técnica CT-e 2026.004 v1.01",
+      "type": "Nota Técnica",
+      "version": "1.01"
+    },
     "eed0f9823e2a4747": {
       "category": "Notas Técnicas",
       "code": "2014.002",
@@ -6284,6 +6716,66 @@
       "type": "Nota Técnica",
       "version": null
     },
+    "fbdce8cde20f2612": {
+      "category": "Notas Técnicas",
+      "change_summary": {
+        "deadlines": [
+          "Homologação: 26/10/2026",
+          "Produção: 16/11/2026"
+        ],
+        "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=tsiloeZ6vBw=",
+        "elements": [
+          "RBT12",
+          "IP01",
+          "IP02",
+          "IP03",
+          "IP04"
+        ],
+        "generated_at": "2026-12-03T14:03:08+00:00",
+        "homologation": "26/10/2026",
+        "homologation_note": null,
+        "production": "16/11/2026",
+        "production_note": null,
+        "purpose": "Esta Nota Técnica tem por objetivo disciplinar as adequações adicionais nos leiautes do BPe, necessárias à implementação das disposições decorrentes da Reforma Tributária do Consumo, regulamentada pela Lei Complementar nº 214/2025, aplicáveis às operações realizadas por contribuintes optantes pelo Simples Nacional. As alterações apresentadas visam viabilizar a apuração assistida do Simples Nacional, por meio da captura estruturada, em nível de item do documento fiscal…",
+        "rules": [],
+        "schedule_excerpt": "ograma Versão Histórico de atualizações Implantação Homologação Implantação Produção 1.00 Criação de campos da tributação de IBS e da CBS no Simples Nacional. 26/10/2026 16/11/2026 1.00 Aplicação da Regras de Validação desta NT. 16/11/2026 14/12/2026 1.00 Evento de Tributação do SN Implementação Futura Implementação Futura. 1 Introdução. Esta Nota Técnica tem por objetivo disciplinar as adequações adicionais nos leiautes do BPe, necessárias à implementação",
+        "schedule_version": "1.00",
+        "sections": [
+          {
+            "items": [
+              "Para atender a esse objetivo, esta Nota Técnica estabelece a inclusão de novos campos e regras de validação destinados a identificar: • a situação cadastral e o enquadramento do contribuinte no âmbito do Simples Nacional;",
+              "Adicionalmente, esta Nota Técnica cria o evento fiscal específico denominado “Evento de Tributação do Simples Nacional” (tpEvent = 412140).",
+              "2.1 Criação do campo tpRegimeIBSCBS.",
+              "3 Novo campo no grupo de identificação do Emitente. # Campo Ele Pai Tipo Ocor."
+            ],
+            "key": "new",
+            "title": "Inclusões"
+          },
+          {
+            "items": [
+              "Rejeição: Grupo de informações do IBS e CBS (gIBSCBS) NÃO PODE ser informado para optante sem regime regular 03 Se CRT = 1 e tpRegimeIBSCBS NÃO estiver informado. (Optante SN sem Regime Regular): – O grupo gTribSN DEVE ser informado, contendo obrigatoriamente…"
+            ],
+            "key": "changed",
+            "title": "Alterações"
+          }
+        ],
+        "status": "ok"
+      },
+      "code": "2026.005",
+      "date": "2026-10-30",
+      "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=tsiloeZ6vBw=",
+      "document": "BP-e",
+      "first_seen": "2026-12-03",
+      "id": "fbdce8cde20f2612",
+      "link": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
+      "previous_summary": "Atualizações para o Simples Nacional no BP-e.",
+      "previous_version": "1.01",
+      "source_key": "cte_notas_tecnicas",
+      "summary": "Atualizações para o Simples Nacional no BP-e.",
+      "title": "Nota Técnica BP-e 2026.005 v1.00",
+      "type": "Nota Técnica",
+      "version": "1.00"
+    },
     "fc9705bb16b0a121": {
       "category": "Notas Técnicas",
       "code": "2020.007",
@@ -6409,5 +6901,5 @@
       "version": "1.20"
     }
   },
-  "last_run": "2026-12-02T09:41:24+00:00"
+  "last_run": "2026-12-03T14:02:56+00:00"
 }
