@@ -1,15 +1,64 @@
 {
-  "generated_at": "2026-12-06T19:37:27+00:00",
-  "total_items": 423,
+  "generated_at": "2026-12-08T00:56:10+00:00",
+  "total_items": 424,
   "counts_by_document": {
+    "BP-e": 18,
     "CTe": 48,
-    "BP-e": 17,
     "NFe": 340,
     "BP-e TA": 3,
     "MDFe": 15
   },
-  "new_last_run": 0,
+  "new_last_run": 1,
   "items": [
+    {
+      "document": "BP-e",
+      "category": "Notas Técnicas",
+      "type": "Nota Técnica",
+      "code": "2026.006",
+      "version": "1.00",
+      "date": "2026-12-07",
+      "title": "Nota Técnica BP-e 2026.006 v1.00",
+      "summary": "Criação dos eventos de Confirmação de embarque e seu cancelamento, além de alteração em regras de validação",
+      "link": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=",
+      "source_key": "cte_notas_tecnicas",
+      "id": "1dcfe014dd8d0636",
+      "first_seen": "2026-12-08",
+      "change_summary": {
+        "status": "ok",
+        "purpose": "Criação dos eventos de Confirmação de embarque e seu cancelamento, além de alteração em regras de validação",
+        "sections": [
+          {
+            "key": "changed",
+            "title": "Alterações",
+            "items": [
+              "Lógica de Apuração do IBS/CBS e Alterações de Alíquotas Conforme estabelece a LC nº 214, a emissão do BPe configura pagamento antecipado da prestação do serviço de transporte.",
+              "• Embarque com Mudança de Alíquota (Virada de Ano / Alteração Legal): Caso ocorra alteração nas alíquotas vigentes entre a data da venda e a data do embarque efetivo (exemplo: bilhete vendido em dezembro/2026 para viagem realizada em janeiro/2027), o emissor…",
+              "Rejeição: BPe já está substituído. na base de dados da SEFAZ 06 Verificar se existe evento de Não Embarque associado ao BPe.",
+              "Rejeição: Protocolo do evento a ser cancelado. não existe, não está associado ao DFe ou já está cancelado Final do Processamento Se o evento de Cancelamento da confirmação do embarque do BPe for homologado o status de retorno deverá ser cStat=135 e o evento…",
+              "Autorização de BPe e BPeTA Regra de Validação Aplic. cStat Efeito Mensagem Se Tipo do BPe = 3 (Substituição): - O BPe substituído não pode ter registrado Evento de Confirmação do Embarque em situação ativa Obrig."
+            ]
+          }
+        ],
+        "elements": [
+          "IP01",
+          "IP02",
+          "IP03",
+          "IP04"
+        ],
+        "rules": [],
+        "homologation": null,
+        "production": null,
+        "homologation_note": null,
+        "production_note": null,
+        "schedule_version": "1.00",
+        "deadlines": [],
+        "schedule_excerpt": "ograma Versão Histórico de atualizações Implantação Homologação Implantação Produção 1.00 • Criação do evento de confirmação do embarque • Criação do evento de cancelamento da confirmação do embarque 02/2027 03/2027 Projeto Bilhete de Passagem Eletrônico – Confirmação do Embarque NT 2026.006 v1.00 Página 4 / 8 1 Introdução. Esta Nota Técnica estabelece as especificações técnicas e regras de negócio para a criação de dois novos eventos no âmbito do Bilhete",
+        "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=41lDzlbw3co=",
+        "generated_at": "2026-12-08T00:56:10+00:00"
+      },
+      "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=41lDzlbw3co=",
+      "is_new": true
+    },
     {
       "document": "CTe",
       "category": "Notas Técnicas",
@@ -84,7 +133,7 @@
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=FFpcPHMUmas=",
       "previous_version": "1.01",
       "previous_summary": "Nota técnica de adequação dos leiautes do BP-e, BPeTA e BP-e TM e das regras de validação referentes à Reforma Tributária do Consumo - RTC.",
-      "is_new": true
+      "is_new": false
     },
     {
       "document": "CTe",
@@ -139,7 +188,7 @@
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=U8zlPsEGk4o=",
       "previous_version": "1.00",
       "previous_summary": "Atualizações para o Simples Nacional no CT-e.",
-      "is_new": true
+      "is_new": false
     },
     {
       "document": "BP-e",
@@ -215,7 +264,7 @@
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=FFpcPHMUmas=",
       "previous_version": "1.00",
       "previous_summary": "Nota técnica de adequação dos leiautes do BP-e, BPeTA e BP-e TM e das regras de validação referentes à Reforma Tributária do Consumo - RTC.",
-      "is_new": true
+      "is_new": false
     },
     {
       "document": "BP-e",
@@ -268,7 +317,7 @@
         "status": "ok"
       },
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=U8zlPsEGk4o=",
-      "is_new": true
+      "is_new": false
     },
     {
       "category": "Informes",
@@ -641,7 +690,7 @@
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ir3st/saoU0=",
       "previous_version": "1.02",
       "previous_summary": "Nota técnica de adequação dos leiautes do BP-e, BPeTA e BP-e TM e das regras de validação referentes à Reforma Tributária do Consumo - RTC.",
-      "is_new": true
+      "is_new": false
     },
     {
       "category": "Notas Técnicas",
@@ -717,7 +766,7 @@
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=tsiloeZ6vBw=",
       "previous_version": "1.01",
       "previous_summary": "Atualizações para o Simples Nacional no CT-e.",
-      "is_new": true
+      "is_new": false
     },
     {
       "category": "Notas Técnicas",
@@ -1035,7 +1084,7 @@
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ir3st/saoU0=",
       "previous_version": "1.02",
       "previous_summary": "Nota técnica de adequação dos leiautes do CT-e, do CT-eOS e da GTV-e.",
-      "is_new": true
+      "is_new": false
     },
     {
       "document": "BP-e",
@@ -1096,7 +1145,7 @@
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=tsiloeZ6vBw=",
       "previous_version": "1.01",
       "previous_summary": "Atualizações para o Simples Nacional no BP-e.",
-      "is_new": true
+      "is_new": false
     },
     {
       "category": "Notas Técnicas",
