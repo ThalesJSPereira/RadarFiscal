@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:44:12+00:00",
+  "generated_at": "2026-12-10T01:54:44+00:00",
   "total_items": 424,
   "counts_by_document": {
     "BP-e": 18,
@@ -8,7 +8,7 @@
     "BP-e TA": 3,
     "MDFe": 15
   },
-  "new_last_run": 1,
+  "new_last_run": 0,
   "items": [
     {
       "document": "BP-e",
