@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:56:53+00:00",
+  "generated_at": "2026-12-12T04:43:09+00:00",
   "total_items": 424,
   "counts_by_document": {
     "BP-e": 18,
@@ -57,7 +57,7 @@
         "status": "ok"
       },
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=41lDzlbw3co=",
-      "is_new": true
+      "is_new": false
     },
     {
       "document": "CTe",
