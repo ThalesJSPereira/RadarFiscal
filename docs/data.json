@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:46:49+00:00",
+  "generated_at": "2026-12-29T19:20:22+00:00",
   "total_items": 428,
   "counts_by_document": {
     "CTe": 50,
@@ -64,7 +64,7 @@
         "status": "ok"
       },
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=hjXACMnI7DQ=",
-      "is_new": true
+      "is_new": false
     },
     {
       "document": "BP-e",
@@ -120,7 +120,7 @@
         "status": "ok"
       },
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=hjXACMnI7DQ=",
-      "is_new": true
+      "is_new": false
     },
     {
       "document": "CTe",
@@ -179,7 +179,7 @@
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=%20T/%20kW/Vs%20A=",
       "previous_version": "1.01",
       "previous_summary": "Atualizações para o Simples Nacional no CT-e.",
-      "is_new": true
+      "is_new": false
     },
     {
       "document": "BP-e",
@@ -238,7 +238,7 @@
       "doc_url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=%20T/%20kW/Vs%20A=",
       "previous_version": "1.01",
       "previous_summary": "Atualizações para o Simples Nacional no BP-e.",
-      "is_new": true
+      "is_new": false
     },
     {
       "document": "BP-e",
